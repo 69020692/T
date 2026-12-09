@@ -1,124 +1,485 @@
-<!DOCTYPE html>
-<html lang="th">
-<head>
+<!DOCTYPE html><html lang="th"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>หน้าหลัก</title>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="47d180ec49189c58===
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: &#39;Prompt&#39;, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mobile-shell {
+      width: 100%;
+      max-width: 390px;
+      min-height: 844px;
+      border: 1px solid;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .content-area {
+      padding: 2.5rem 1.5rem 2rem;
+      flex: 1;
+    }
+
+    .screen-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .screen-title {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+    }
+
+    .main-sections {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .info-card {
+      border: 1px solid;
+      border-radius: 1rem;
+      padding: 1.25rem;
+      transition: opacity 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .card-title-bordered {
+      margin: 0 0 0.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .card-title {
+      margin: 0 0 1rem;
+      font-size: 17px;
+      font-weight: 700;
+      text-align: left;
+    }
+
+    .info-list {
+      font-size: 14px;
+    }
+
+    .info-row {
+      padding: 0.75rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .info-row + .info-row {
+      border-top: 1px solid;
+    }
+
+    .info-label {
+      font-weight: 300;
+    }
+
+    .info-value {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .schedule-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+    }
+
+    .schedule-row {
+      border: 1px solid;
+      border-radius: 0.75rem;
+      padding: 0.75rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .schedule-label {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .schedule-time {
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: 0.05em;
+    }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.875rem;
+      padding-top: 0.5rem;
+    }
+
+    .action-btn {
+      width: 100%;
+      padding: 0.875rem 1rem;
+      border-radius: 0.75rem;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .action-btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .edit-btn {
+      border: none;
+    }
+
+    .delete-btn {
+      border: 1px solid;
+    }
+
+    .delete-btn:disabled {
+      cursor: not-allowed;
+    }
+
+    .bottom-footer {
+      border-top: 1px solid;
+      backdrop-filter: blur(8px);
+      padding: 0.75rem;
+    }
+
+    .bottom-nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .nav-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      padding: 0.375rem 0;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .nav-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: -0.025em;
+    }
+
+    .nav-tab.is-active .nav-label {
+      font-weight: 700;
+    }
+  ">
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 884px;
       font-family: 'Prompt', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mobile-shell {
+      width: 100%;
+      max-width: 390px;
+      min-height: 844px;
+      border: 1px solid;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .content-area {
+      padding: 2.5rem 1.5rem 2rem;
+      flex: 1;
+    }
+
+    .screen-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .screen-title {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+    }
+
+    .main-sections {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .info-card {
+      border: 1px solid;
+      border-radius: 1rem;
+      padding: 1.25rem;
+      transition: opacity 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .card-title-bordered {
+      margin: 0 0 0.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .card-title {
+      margin: 0 0 1rem;
+      font-size: 17px;
+      font-weight: 700;
+      text-align: left;
+    }
+
+    .info-list {
+      font-size: 14px;
+    }
+
+    .info-row {
+      padding: 0.75rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .info-row + .info-row {
+      border-top: 1px solid;
+    }
+
+    .info-label {
+      font-weight: 300;
+    }
+
+    .info-value {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .schedule-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+    }
+
+    .schedule-row {
+      border: 1px solid;
+      border-radius: 0.75rem;
+      padding: 0.75rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .schedule-label {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .schedule-time {
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: 0.05em;
+    }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.875rem;
+      padding-top: 0.5rem;
+    }
+
+    .action-btn {
+      width: 100%;
+      padding: 0.875rem 1rem;
+      border-radius: 0.75rem;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .action-btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .edit-btn {
+      border: none;
+    }
+
+    .delete-btn {
+      border: 1px solid;
+    }
+
+    .delete-btn:disabled {
+      cursor: not-allowed;
+    }
+
+    .bottom-footer {
+      border-top: 1px solid;
+      backdrop-filter: blur(8px);
+      padding: 0.75rem;
+    }
+
+    .bottom-nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .nav-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      padding: 0.375rem 0;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .nav-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: -0.025em;
+    }
+
+    .nav-tab.is-active .nav-label {
+      font-weight: 700;
     }
   </style>
 </head>
-<body class="bg-gray-50 flex justify-center items-center min-h-screen text-gray-800 antialiased selection:bg-gray-200">
-
+<body>
   <!-- Mobile Container (390px) -->
-  <div class="w-full max-w-[390px] min-h-[844px] bg-white border border-gray-100 flex flex-col justify-between relative shadow-sm">
-
+  <div class="mobile-shell">
     <!-- Main Content Area -->
-    <div class="px-6 pt-10 pb-8 flex-1">
-      
+    <div class="content-area">
       <!-- Screen Header -->
-      <header class="text-center mb-8">
-        <h1 class="text-[26px] font-bold text-gray-900 tracking-tight leading-tight">หน้าหลัก</h1>
+      <header class="screen-header">
+        <h1 class="screen-title">หน้าหลัก</h1>
       </header>
 
-      <main class="space-y-6">
-        
+      <main class="main-sections">
         <!-- Section: ข้อมูลสัตว์เลี้ยง -->
-        <section id="pet-info-card" class="border border-gray-200/80 rounded-2xl p-5 bg-white shadow-[0_2px_8px_rgba(0,0,0,0.02)] transition-opacity duration-300">
-          <h2 class="text-[17px] font-bold text-gray-900 pb-3 mb-1 border-b border-gray-100">
+        <section id="pet-info-card" class="info-card">
+          <h2 class="card-title-bordered">
             ข้อมูลสัตว์เลี้ยง
           </h2>
-
-          <div class="divide-y divide-gray-100/70 text-[14px]">
-            <div class="py-3 flex justify-between items-center">
-              <span class="text-gray-500 font-light">สายพันธุ์:</span>
-              <span id="val-breed" class="font-semibold text-gray-800 text-[15px]">ตุ๊กตา</span>
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-label">สายพันธุ์:</span>
+              <span id="val-breed" class="info-value">ตุ๊กตา</span>
             </div>
-
-            <div class="py-3 flex justify-between items-center">
-              <span class="text-gray-500 font-light">น้ำหนัก:</span>
-              <span id="val-weight" class="font-semibold text-gray-800 text-[15px]">4 กิโลกรัม</span>
+            <div class="info-row">
+              <span class="info-label">น้ำหนัก:</span>
+              <span id="val-weight" class="info-value">4 กิโลกรัม</span>
             </div>
-
-            <div class="py-3 flex justify-between items-center">
-              <span class="text-gray-500 font-light">ปริมาณอาหาร:</span>
-              <span id="val-food" class="font-semibold text-gray-800 text-[15px]">345 กรัมต่อวัน</span>
+            <div class="info-row">
+              <span class="info-label">ปริมาณอาหาร:</span>
+              <span id="val-food" class="info-value">345 กรัมต่อวัน</span>
             </div>
           </div>
         </section>
 
         <!-- Section: จ่ายอาหารอัตโนมัติ -->
-        <section class="border border-gray-200/80 rounded-2xl p-5 bg-white shadow-[0_2px_8px_rgba(0,0,0,0.02)]">
-          <h2 class="text-[17px] font-bold text-gray-900 mb-4 text-left">
+        <section class="info-card">
+          <h2 class="card-title">
             จ่ายอาหารอัตโนมัติ
           </h2>
-
-          <div class="space-y-2.5">
+          <div class="schedule-list">
             <!-- Time Row 1 -->
-            <div class="bg-gray-50/80 rounded-xl px-4 py-3 flex justify-between items-center border border-gray-100/60">
-              <span class="text-[14px] text-gray-600 font-medium">ครั้งที่ 1:</span>
-              <span class="font-bold text-[17px] text-gray-900 tracking-wider">06.00</span>
+            <div class="schedule-row">
+              <span class="schedule-label">ครั้งที่ 1:</span>
+              <span class="schedule-time">06.00</span>
             </div>
-
             <!-- Time Row 2 -->
-            <div class="bg-gray-50/80 rounded-xl px-4 py-3 flex justify-between items-center border border-gray-100/60">
-              <span class="text-[14px] text-gray-600 font-medium">ครั้งที่ 2:</span>
-              <span class="font-bold text-[17px] text-gray-900 tracking-wider">14.00</span>
+            <div class="schedule-row">
+              <span class="schedule-label">ครั้งที่ 2:</span>
+              <span class="schedule-time">14.00</span>
             </div>
           </div>
         </section>
 
         <!-- Action Buttons -->
-        <div class="grid grid-cols-2 gap-3.5 pt-2">
+        <div class="action-grid">
           <!-- Edit Button -->
-          <button type="button" class="w-full bg-gray-900 hover:bg-black text-white font-medium py-3.5 px-4 rounded-xl text-[14px] transition-colors duration-150 flex items-center justify-center shadow-sm active:scale-[0.98]">
+          <button type="button" class="action-btn edit-btn">
             แก้ไขข้อมูล
           </button>
-          
+
           <!-- Delete Button (Poka-Yoke: Double-Tap) -->
-          <button 
-            type="button" 
-            id="delete-btn"
-            onclick="handleDeleteClick()"
-            class="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-3.5 px-4 rounded-xl text-[14px] transition-all duration-200 flex items-center justify-center border border-gray-200/60 active:scale-[0.98]">
+          <button type="button" id="delete-btn" onclick="handleDeleteClick()" class="action-btn delete-btn">
             ลบข้อมูล
           </button>
         </div>
-
       </main>
     </div>
 
     <!-- Bottom Navigation Bar (Text Only) -->
-    <footer class="border-t border-gray-100 bg-white/95 backdrop-blur px-3 py-3">
-      <nav class="flex justify-around items-center">
+    <footer class="bottom-footer">
+      <nav class="bottom-nav">
         <!-- Tab: หน้าหลัก (Active) -->
-        <a href="#" class="flex flex-col items-center justify-center flex-1 py-1.5 text-gray-900">
-          <span class="text-[11px] font-bold tracking-tight">หน้าหลัก</span>
+        <a href="#" class="nav-tab is-active">
+          <span class="nav-label">หน้าหลัก</span>
         </a>
-
         <!-- Tab: จ่ายอาหาร -->
-        <a href="#" class="flex flex-col items-center justify-center flex-1 py-1.5 text-gray-400 hover:text-gray-700 transition-colors">
-          <span class="text-[11px] font-medium tracking-tight">จ่ายอาหาร</span>
+        <a href="#" class="nav-tab">
+          <span class="nav-label">จ่ายอาหาร</span>
         </a>
-
         <!-- Tab: ตรวจสอบอาหาร -->
-        <a href="#" class="flex flex-col items-center justify-center flex-1 py-1.5 text-gray-400 hover:text-gray-700 transition-colors">
-          <span class="text-[11px] font-medium tracking-tight">ตรวจสอบอาหาร</span>
+        <a href="#" class="nav-tab">
+          <span class="nav-label">ตรวจสอบอาหาร</span>
         </a>
-
         <!-- Tab: กล้อง -->
-        <a href="#" class="flex flex-col items-center justify-center flex-1 py-1.5 text-gray-400 hover:text-gray-700 transition-colors">
-          <span class="text-[11px] font-medium tracking-tight">กล้อง</span>
+        <a href="#" class="nav-tab">
+          <span class="nav-label">กล้อง</span>
         </a>
       </nav>
     </footer>
-
   </div>
 
   <script>
@@ -130,27 +491,19 @@
       deleteClickCount++;
 
       if (deleteClickCount === 1) {
-        // First Click: เตือนให้กดยืนยันอีกครั้ง
         btn.innerText = 'กดอีกครั้งเพื่อลบ';
-        btn.className = 'w-full bg-gray-900 text-white font-medium py-3.5 px-4 rounded-xl text-[14px] transition-all duration-200 flex items-center justify-center border border-gray-900 active:scale-[0.98] shadow-sm ring-2 ring-gray-900/10';
-        
-        // รีเซ็ตอัตโนมัติหากไม่กดซ้ำภายใน 3 วินาที
         deleteTimer = setTimeout(() => {
           resetDeleteBtn();
         }, 3000);
       } else if (deleteClickCount === 2) {
-        // Second Click: ยืนยันการลบข้อมูล (ไม่มีข้อความแจ้งเตือน)
         clearTimeout(deleteTimer);
-        
-        // เคลียร์ค่าข้อมูล
+
         document.getElementById('val-breed').innerText = '-';
         document.getElementById('val-weight').innerText = '-';
         document.getElementById('val-food').innerText = '-';
-        
-        // คืนสถานะปุ่ม
+
         btn.innerText = 'ลบข้อมูลแล้ว';
         btn.disabled = true;
-        btn.className = 'w-full bg-gray-100 text-gray-400 font-medium py-3.5 px-4 rounded-xl text-[14px] cursor-not-allowed border border-gray-200/50 flex items-center justify-center';
       }
     }
 
@@ -159,10 +512,9 @@
       const btn = document.getElementById('delete-btn');
       if (!btn.disabled) {
         btn.innerText = 'ลบข้อมูล';
-        btn.className = 'w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-3.5 px-4 rounded-xl text-[14px] transition-all duration-200 flex items-center justify-center border border-gray-200/60 active:scale-[0.98]';
       }
     }
   </script>
 
-</body>
-</html>
+
+</body></html>
