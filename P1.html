@@ -197,6 +197,7 @@
     <h1 class="welcome-title">
       ยินดีต้อนรับเข้าสู่แอปพลิเคชัน
     </h1>
+
     <!-- ส่วนกดยินยอมเงื่อนไขการใช้งาน -->
     <label class="consent-label">
       <input id="agreeCheck" type="checkbox" class="consent-checkbox" onchange="toggleStartButton(this)">
@@ -204,15 +205,19 @@
         ฉันยอมรับเงื่อนไขและข้อตกลงการใช้งานแอปพลิเคชัน
       </span>
     </label>
+
     <!-- ปุ่มเริ่ม (เริ่มต้นเป็น Disabled) -->
     <button id="startBtn" type="button" disabled class="start-btn">
       เริ่ม
     </button>
   </main>
+
   <script>
     function toggleStartButton(checkbox) {
       const btn = document.getElementById('startBtn');
       btn.disabled = !checkbox.checked;
     }
   </script>
+
+
 </body></html>
