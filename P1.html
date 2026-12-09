@@ -1,60 +1,218 @@
-<!DOCTYPE html>
-<html lang="th">
-<head>
+<!DOCTYPE html><html lang="th"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>หน้าแรก - ยินดีต้อนรับ (พร้อมเงื่อนไขยินยอม)</title>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <style>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="24b5664bc56ec72b===
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: &#39;Sarabun&#39;, sans-serif;
+    }
+
+    .welcome-container {
+      width: 100%;
+      max-width: 24rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.5rem;
+    }
+
+    .welcome-title {
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .consent-label {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      cursor: pointer;
+      text-align: left;
+      user-select: none;
+    }
+
+    .consent-checkbox {
+      width: 1rem;
+      height: 1rem;
+      margin: 0;
+      flex-shrink: 0;
+      border-radius: 0.25rem;
+      cursor: pointer;
+    }
+
+    .consent-text {
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+
+    .start-btn {
+      width: 100%;
+      padding: 0.875rem 1.5rem;
+      font-family: inherit;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      font-weight: 500;
+      border: none;
+      border-radius: 0.75rem;
+      outline: none;
+      transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .start-btn:disabled {
+      box-shadow: none;
+      cursor: not-allowed;
+    }
+
+    .start-btn:not(:disabled) {
+      cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+      .welcome-title {
+        font-size: 1.5rem;
+        line-height: 2rem;
+      }
+
+      .consent-text {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+      }
+    }
+  ">
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 884px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
       font-family: 'Sarabun', sans-serif;
+    }
+
+    .welcome-container {
+      width: 100%;
+      max-width: 24rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.5rem;
+    }
+
+    .welcome-title {
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .consent-label {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      cursor: pointer;
+      text-align: left;
+      user-select: none;
+    }
+
+    .consent-checkbox {
+      width: 1rem;
+      height: 1rem;
+      margin: 0;
+      flex-shrink: 0;
+      border-radius: 0.25rem;
+      cursor: pointer;
+    }
+
+    .consent-text {
+      font-size: 0.75rem;
+      line-height: 1rem;
+    }
+
+    .start-btn {
+      width: 100%;
+      padding: 0.875rem 1.5rem;
+      font-family: inherit;
+      font-size: 1rem;
+      line-height: 1.5rem;
+      font-weight: 500;
+      border: none;
+      border-radius: 0.75rem;
+      outline: none;
+      transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .start-btn:disabled {
+      box-shadow: none;
+      cursor: not-allowed;
+    }
+
+    .start-btn:not(:disabled) {
+      cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+      .welcome-title {
+        font-size: 1.5rem;
+        line-height: 2rem;
+      }
+
+      .consent-text {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+      }
     }
   </style>
 </head>
-<body class="bg-white text-neutral-900 min-h-screen flex flex-col justify-center items-center p-6 selection:bg-neutral-200">
-  <main class="w-full max-w-sm flex flex-col items-center text-center space-y-6">
+<body>
+  <main class="welcome-container">
     <!-- หัวข้อต้อนรับ -->
-    <h1 class="text-xl md:text-2xl font-bold tracking-tight text-neutral-900">
+    <h1 class="welcome-title">
       ยินดีต้อนรับเข้าสู่แอปพลิเคชัน
     </h1>
-
     <!-- ส่วนกดยินยอมเงื่อนไขการใช้งาน -->
-    <label class="flex items-center space-x-3 cursor-pointer text-left select-none group">
-      <input 
-        id="agreeCheck" 
-        type="checkbox" 
-        class="w-4 h-4 text-neutral-900 border-neutral-300 rounded focus:ring-neutral-500 cursor-pointer"
-        onchange="toggleStartButton(this)"
-      >
-      <span class="text-xs md:text-sm text-neutral-600 group-hover:text-neutral-900 transition-colors">
+    <label class="consent-label">
+      <input id="agreeCheck" type="checkbox" class="consent-checkbox" onchange="toggleStartButton(this)">
+      <span class="consent-text">
         ฉันยอมรับเงื่อนไขและข้อตกลงการใช้งานแอปพลิเคชัน
       </span>
     </label>
-
     <!-- ปุ่มเริ่ม (เริ่มต้นเป็น Disabled) -->
-    <button 
-      id="startBtn"
-      type="button"
-      disabled
-      class="w-full py-3.5 px-6 bg-neutral-300 text-neutral-500 font-medium rounded-xl shadow-none cursor-not-allowed transition-all duration-200 focus:outline-none">
+    <button id="startBtn" type="button" disabled class="start-btn">
       เริ่ม
     </button>
   </main>
-
   <script>
     function toggleStartButton(checkbox) {
       const btn = document.getElementById('startBtn');
-      if (checkbox.checked) {
-        btn.disabled = false;
-        btn.className = "w-full py-3.5 px-6 bg-neutral-900 hover:bg-neutral-800 active:bg-neutral-950 text-white font-medium rounded-xl shadow-sm cursor-pointer transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-neutral-400 focus:ring-offset-2";
-      } else {
-        btn.disabled = true;
-        btn.className = "w-full py-3.5 px-6 bg-neutral-300 text-neutral-500 font-medium rounded-xl shadow-none cursor-not-allowed transition-all duration-200 focus:outline-none";
-      }
+      btn.disabled = !checkbox.checked;
     }
   </script>
-</body>
-</html>
+</body></html>
