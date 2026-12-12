@@ -48,10 +48,14 @@
       user-select: none;
     }
     .consent-checkbox {
+      appearance: none;
+      -webkit-appearance: none;
       width: 1rem;
       height: 1rem;
       margin: 0;
       flex-shrink: 0;
+      background: none;
+      border: 1px solid;
       border-radius: 0.25rem;
       cursor: pointer;
     }
@@ -95,21 +99,15 @@
     </h1>
     <!-- ส่วนกดยินยอมเงื่อนไขการใช้งาน -->
     <label class="consent-label">
-      <input id="agreeCheck" type="checkbox" class="consent-checkbox" onchange="toggleStartButton(this)">
+      <input id="agreeCheck" type="checkbox" class="consent-checkbox">
       <span class="consent-text">
         ฉันยอมรับเงื่อนไขและข้อตกลงการใช้งานแอปพลิเคชัน
       </span>
     </label>
-    <!-- ปุ่มเริ่ม (เริ่มต้นเป็น Disabled) -->
-    <button id="startBtn" type="button" disabled class="start-btn">
+    <!-- ปุ่มเริ่ม -->
+    <button id="startBtn" type="button" class="start-btn">
       เริ่ม
     </button>
   </main>
-  <script>
-    function toggleStartButton(checkbox) {
-      const btn = document.getElementById('startBtn');
-      btn.disabled = !checkbox.checked;
-    }
-  </script>
 </body>
 </html>
