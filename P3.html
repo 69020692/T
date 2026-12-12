@@ -228,7 +228,7 @@
             แก้ไขข้อมูล
           </button>
           <!-- Delete Button (Poka-Yoke: Double-Tap) -->
-          <button type="button" id="delete-btn" class="action-btn delete-btn">
+          <button type="button" id="delete-btn" onclick="handleDeleteClick()" class="action-btn delete-btn">
             ลบข้อมูล
           </button>
         </div>
@@ -256,5 +256,33 @@
       </nav>
     </footer>
   </div>
+  <script>
+    let deleteClickCount = 0;
+    let deleteTimer = null;
+    function handleDeleteClick() {
+      const btn = document.getElementById('delete-btn');
+      deleteClickCount++;
+      if (deleteClickCount === 1) {
+        btn.innerText = 'กดอีกครั้งเพื่อลบ';
+        deleteTimer = setTimeout(() => {
+          resetDeleteBtn();
+        }, 3000);
+      } else if (deleteClickCount === 2) {
+        clearTimeout(deleteTimer);
+        document.getElementById('val-breed').innerText = '-';
+        document.getElementById('val-weight').innerText = '-';
+        document.getElementById('val-food').innerText = '-';
+        btn.innerText = 'ลบข้อมูลแล้ว';
+        btn.disabled = true;
+      }
+    }
+    function resetDeleteBtn() {
+      deleteClickCount = 0;
+      const btn = document.getElementById('delete-btn');
+      if (!btn.disabled) {
+        btn.innerText = 'ลบข้อมูล';
+      }
+    }
+  </script>
 </body>
 </html>
