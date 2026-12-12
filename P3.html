@@ -1,211 +1,18 @@
-<!DOCTYPE html><html lang="th"><head>
+<!DOCTYPE html>
+<html lang="th">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>หน้าหลัก</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-  <style data-stitch-css-vh="c4368dfeee17d510===
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
     *,
     *::before,
     *::after {
       box-sizing: border-box;
     }
-
-    body {
-      margin: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      font-family: &#39;Prompt&#39;, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .mobile-shell {
-      width: 100%;
-      max-width: 390px;
-      min-height: 844px;
-      border: 1px solid;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-    }
-
-    .content-area {
-      padding: 2.5rem 1.5rem 2rem;
-      flex: 1;
-    }
-
-    .screen-header {
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-
-    .screen-title {
-      margin: 0;
-      font-size: 26px;
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      line-height: 1.25;
-    }
-
-    .main-sections {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-
-    .info-card {
-      border: 1px solid;
-      border-radius: 1rem;
-      padding: 1.25rem;
-      transition: opacity 300ms cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    .card-title-bordered {
-      margin: 0 0 0.25rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid;
-      font-size: 17px;
-      font-weight: 700;
-    }
-
-    .card-title {
-      margin: 0 0 1rem;
-      font-size: 17px;
-      font-weight: 700;
-      text-align: left;
-    }
-
-    .info-list {
-      font-size: 14px;
-    }
-
-    .info-row {
-      padding: 0.75rem 0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .info-row + .info-row {
-      border-top: 1px solid;
-    }
-
-    .info-label {
-      font-weight: 300;
-    }
-
-    .info-value {
-      font-weight: 600;
-      font-size: 15px;
-    }
-
-    .schedule-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.625rem;
-    }
-
-    .schedule-row {
-      border: 1px solid;
-      border-radius: 0.75rem;
-      padding: 0.75rem 1rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .schedule-label {
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    .schedule-time {
-      font-weight: 700;
-      font-size: 17px;
-      letter-spacing: 0.05em;
-    }
-
-    .action-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.875rem;
-      padding-top: 0.5rem;
-    }
-
-    .action-btn {
-      width: 100%;
-      padding: 0.875rem 1rem;
-      background: none;
-      border-radius: 0.75rem;
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 500;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    .action-btn:active:not(:disabled) {
-      transform: scale(0.98);
-    }
-
-    .edit-btn {
-      border: 1px solid;
-    }
-
-    .delete-btn {
-      border: 1px solid;
-    }
-
-    .delete-btn:disabled {
-      cursor: not-allowed;
-    }
-
-    .bottom-footer {
-      border-top: 1px solid;
-      backdrop-filter: blur(8px);
-      padding: 0.75rem;
-    }
-
-    .bottom-nav {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-    }
-
-    .nav-tab {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      flex: 1;
-      padding: 0.375rem 0;
-      text-decoration: none;
-      filter: brightness(0);
-    }
-
-    .nav-label {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: -0.025em;
-    }
-
-    .nav-tab.is-active .nav-label {
-      font-weight: 700;
-    }
-  ">
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
     body {
       margin: 0;
       display: flex;
@@ -215,7 +22,6 @@
       font-family: 'Prompt', sans-serif;
       -webkit-font-smoothing: antialiased;
     }
-
     .mobile-shell {
       width: 100%;
       max-width: 390px;
@@ -226,83 +32,69 @@
       justify-content: space-between;
       position: relative;
     }
-
     .content-area {
       padding: 2.5rem 1.5rem 2rem;
       flex: 1;
     }
-
     .screen-header {
       text-align: center;
       margin-bottom: 2rem;
     }
-
     .screen-title {
       margin: 0;
-      font-size: 26px;
+      font-size: 24px;
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.25;
     }
-
     .main-sections {
       display: flex;
       flex-direction: column;
       gap: 1.5rem;
     }
-
     .info-card {
       border: 1px solid;
       border-radius: 1rem;
       padding: 1.25rem;
       transition: opacity 300ms cubic-bezier(0.4, 0, 0.2, 1);
     }
-
     .card-title-bordered {
       margin: 0 0 0.25rem;
       padding-bottom: 0.75rem;
       border-bottom: 1px solid;
-      font-size: 17px;
+      font-size: 15px;
       font-weight: 700;
     }
-
     .card-title {
       margin: 0 0 1rem;
-      font-size: 17px;
+      font-size: 15px;
       font-weight: 700;
       text-align: left;
     }
-
     .info-list {
       font-size: 14px;
     }
-
     .info-row {
       padding: 0.75rem 0;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-
     .info-row + .info-row {
       border-top: 1px solid;
     }
-
     .info-label {
       font-weight: 300;
     }
-
     .info-value {
       font-weight: 600;
       font-size: 15px;
     }
-
     .schedule-list {
       display: flex;
       flex-direction: column;
       gap: 0.625rem;
     }
-
     .schedule-row {
       border: 1px solid;
       border-radius: 0.75rem;
@@ -311,25 +103,21 @@
       justify-content: space-between;
       align-items: center;
     }
-
     .schedule-label {
       font-size: 14px;
       font-weight: 500;
     }
-
     .schedule-time {
       font-weight: 700;
       font-size: 17px;
       letter-spacing: 0.05em;
     }
-
     .action-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.875rem;
       padding-top: 0.5rem;
     }
-
     .action-btn {
       width: 100%;
       padding: 0.875rem 1rem;
@@ -344,35 +132,28 @@
       cursor: pointer;
       transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
     }
-
     .action-btn:active:not(:disabled) {
       transform: scale(0.98);
     }
-
     .edit-btn {
       border: 1px solid;
     }
-
     .delete-btn {
       border: 1px solid;
     }
-
     .delete-btn:disabled {
       cursor: not-allowed;
     }
-
     .bottom-footer {
       border-top: 1px solid;
       backdrop-filter: blur(8px);
       padding: 0.75rem;
     }
-
     .bottom-nav {
       display: flex;
       justify-content: space-around;
       align-items: center;
     }
-
     .nav-tab {
       display: flex;
       flex-direction: column;
@@ -383,13 +164,11 @@
       text-decoration: none;
       filter: brightness(0);
     }
-
     .nav-label {
       font-size: 11px;
       font-weight: 500;
       letter-spacing: -0.025em;
     }
-
     .nav-tab.is-active .nav-label {
       font-weight: 700;
     }
@@ -404,7 +183,6 @@
       <header class="screen-header">
         <h1 class="screen-title">หน้าหลัก</h1>
       </header>
-
       <main class="main-sections">
         <!-- Section: ข้อมูลสัตว์เลี้ยง -->
         <section id="pet-info-card" class="info-card">
@@ -426,7 +204,6 @@
             </div>
           </div>
         </section>
-
         <!-- Section: จ่ายอาหารอัตโนมัติ -->
         <section class="info-card">
           <h2 class="card-title">
@@ -445,14 +222,12 @@
             </div>
           </div>
         </section>
-
         <!-- Action Buttons -->
         <div class="action-grid">
           <!-- Edit Button -->
           <button type="button" class="action-btn edit-btn">
             แก้ไขข้อมูล
           </button>
-
           <!-- Delete Button (Poka-Yoke: Double-Tap) -->
           <button type="button" id="delete-btn" onclick="handleDeleteClick()" class="action-btn delete-btn">
             ลบข้อมูล
@@ -460,7 +235,6 @@
         </div>
       </main>
     </div>
-
     <!-- Bottom Navigation Bar (Text Only) -->
     <footer class="bottom-footer">
       <nav class="bottom-nav">
@@ -483,15 +257,12 @@
       </nav>
     </footer>
   </div>
-
   <script>
     let deleteClickCount = 0;
     let deleteTimer = null;
-
     function handleDeleteClick() {
       const btn = document.getElementById('delete-btn');
       deleteClickCount++;
-
       if (deleteClickCount === 1) {
         btn.innerText = 'กดอีกครั้งเพื่อลบ';
         deleteTimer = setTimeout(() => {
@@ -499,16 +270,13 @@
         }, 3000);
       } else if (deleteClickCount === 2) {
         clearTimeout(deleteTimer);
-
         document.getElementById('val-breed').innerText = '-';
         document.getElementById('val-weight').innerText = '-';
         document.getElementById('val-food').innerText = '-';
-
         btn.innerText = 'ลบข้อมูลแล้ว';
         btn.disabled = true;
       }
     }
-
     function resetDeleteBtn() {
       deleteClickCount = 0;
       const btn = document.getElementById('delete-btn');
@@ -517,6 +285,5 @@
       }
     }
   </script>
-
-
-</body></html>
+</body>
+</html>
