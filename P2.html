@@ -197,6 +197,7 @@
     .submit-btn:disabled {
       font-weight: 500;
       gap: 0.625rem;
+      opacity: 0.45;
       cursor: not-allowed;
     }
     .submit-btn:not(:disabled) {
@@ -351,5 +352,14 @@
       </div>
     </form>
   </main>
+  <script>
+    const foodInput = document.getElementById('food-input');
+    foodInput.addEventListener('input', () => {
+      const val = parseFloat(foodInput.value);
+      if (!isNaN(val) && val > 2000) {
+        foodInput.value = '2000';
+      }
+    });
+  </script>
 </body>
 </html>
