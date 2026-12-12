@@ -72,7 +72,7 @@
       text-align: left;
     }
     .info-list {
-      font-size: 14px;
+      font-size: 15px;
     }
     .info-row {
       padding: 0.75rem 0;
@@ -104,12 +104,12 @@
       align-items: center;
     }
     .schedule-label {
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 500;
     }
     .schedule-time {
       font-weight: 700;
-      font-size: 17px;
+      font-size: 15px;
       letter-spacing: 0.05em;
     }
     .action-grid {
@@ -124,7 +124,7 @@
       background: none;
       border-radius: 0.75rem;
       font-family: inherit;
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 500;
       display: flex;
       align-items: center;
@@ -162,10 +162,9 @@
       flex: 1;
       padding: 0.375rem 0;
       text-decoration: none;
-      filter: brightness(0);
     }
     .nav-label {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 500;
       letter-spacing: -0.025em;
     }
@@ -229,7 +228,7 @@
             แก้ไขข้อมูล
           </button>
           <!-- Delete Button (Poka-Yoke: Double-Tap) -->
-          <button type="button" id="delete-btn" onclick="handleDeleteClick()" class="action-btn delete-btn">
+          <button type="button" id="delete-btn" class="action-btn delete-btn">
             ลบข้อมูล
           </button>
         </div>
@@ -239,51 +238,23 @@
     <footer class="bottom-footer">
       <nav class="bottom-nav">
         <!-- Tab: หน้าหลัก (Active) -->
-        <a href="#" class="nav-tab is-active">
+        <a class="nav-tab is-active">
           <span class="nav-label">หน้าหลัก</span>
         </a>
         <!-- Tab: จ่ายอาหาร -->
-        <a href="#" class="nav-tab">
+        <a class="nav-tab">
           <span class="nav-label">จ่ายอาหาร</span>
         </a>
         <!-- Tab: ตรวจสอบอาหาร -->
-        <a href="#" class="nav-tab">
+        <a class="nav-tab">
           <span class="nav-label">ตรวจสอบอาหาร</span>
         </a>
         <!-- Tab: กล้อง -->
-        <a href="#" class="nav-tab">
+        <a class="nav-tab">
           <span class="nav-label">กล้อง</span>
         </a>
       </nav>
     </footer>
   </div>
-  <script>
-    let deleteClickCount = 0;
-    let deleteTimer = null;
-    function handleDeleteClick() {
-      const btn = document.getElementById('delete-btn');
-      deleteClickCount++;
-      if (deleteClickCount === 1) {
-        btn.innerText = 'กดอีกครั้งเพื่อลบ';
-        deleteTimer = setTimeout(() => {
-          resetDeleteBtn();
-        }, 3000);
-      } else if (deleteClickCount === 2) {
-        clearTimeout(deleteTimer);
-        document.getElementById('val-breed').innerText = '-';
-        document.getElementById('val-weight').innerText = '-';
-        document.getElementById('val-food').innerText = '-';
-        btn.innerText = 'ลบข้อมูลแล้ว';
-        btn.disabled = true;
-      }
-    }
-    function resetDeleteBtn() {
-      deleteClickCount = 0;
-      const btn = document.getElementById('delete-btn');
-      if (!btn.disabled) {
-        btn.innerText = 'ลบข้อมูล';
-      }
-    }
-  </script>
 </body>
 </html>
